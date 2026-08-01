@@ -1,0 +1,19 @@
+version: "3.8"
+services:
+  train:
+    build:
+      context: .
+      dockerfile: Dockerfile.train
+    volumes:
+      - ./output:/app/output
+
+  serve:
+    build:
+      context: .
+      dockerfile: Dockerfile.serve
+    ports:
+      - "7860:7860"
+    volumes:
+      - ./output:/app/model
+    depends_on:
+      - train
