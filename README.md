@@ -46,8 +46,6 @@ docker build -f Dockerfile.serve -t housing-app .
 docker run -p 7860:7860 -v $(pwd)/output:/app/model housing-app
 ```
 
-Then open **http://localhost:7860**.
-
 ## What this demonstrates
 
 - Splitting training and serving into separate containers with different dependencies
