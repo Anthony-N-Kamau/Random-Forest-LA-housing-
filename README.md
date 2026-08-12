@@ -30,8 +30,6 @@ docker-compose up --build
 
 This builds and runs the training container first (which saves the model into a shared `output/` folder), then starts the serving container, which loads that model and exposes a Gradio interface.
 
-Once running, open **http://localhost:7860** in your browser to use the predictor.
-
 ### Option B: Run each stage manually
 
 **Train:**
